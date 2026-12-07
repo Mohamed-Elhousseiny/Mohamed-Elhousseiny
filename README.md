@@ -1,16 +1,22 @@
-## Hi there 👋
+# Mohamed Elhousseiny
 
-<!--
-**Mohamed-Elhousseiny/Mohamed-Elhousseiny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student and developer from Egypt. I build for the web.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C++
+- HTML, CSS and JavaScript
+- Git and GitHub
+
+## Projects
+
+- *Al-Hussein School* — a school website built as a single self-contained HTML page: https://mohamed-elhousseiny.github.io/al-hussein-school/school.html
+- *NOVELIST* — a platform for publishing my novels. In progress.
+
+## Currently
+
+- Learning more C++ and practicing problem solving.
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/mohamed-elhossieny-a58827442/
